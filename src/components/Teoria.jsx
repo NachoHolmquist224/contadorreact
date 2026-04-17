@@ -1,6 +1,7 @@
 import React from "react";
 
-const Teoria = (props) => {
+//const Teoria = (props) => { //Se invocan con {props.nombre}
+const Teoria = ({ comisionProps, moduloProps }) => { //Se invocan con {nombre} unicamente
   return (
     <article>
       <h2>Teoria de React</h2>
@@ -30,8 +31,8 @@ const Teoria = (props) => {
         automáticamente en la interfaz de usuario.
       </p>
       <div className="alert alert-primary" role="alert">
-        Curso Fullstack comision: {props.comisionProps} modulo{" "}
-        {props.moduloProps}
+        Curso Fullstack comision: {comisionProps} modulo{" "}
+        {moduloProps}
       </div>
     </article>
   );
