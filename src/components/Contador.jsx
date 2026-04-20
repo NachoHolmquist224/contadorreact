@@ -1,12 +1,14 @@
+import { useState } from "react";
+
 const Contador = () => {
   //AQUI VA LA LÓGICA!!!
-  let numero = 0
+  const [numero, setnumero] = useState(0)
 
   const incrementar = () => {
-    numero = numero +1
+    setnumero(numero + 1)
   }
   const decrementar = () => {
-    numero = numero -1
+    numero--
   }
 
   return (
